@@ -1,0 +1,16 @@
+# Local Firebase Credentials
+firebase-config.js
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
